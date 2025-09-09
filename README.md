@@ -18,3 +18,13 @@
 15. 'git branch'- list branches
 
 ---
+
+### 1) 'ls'- list contents
+**What it does:** Lists files and directories in the current directory. 
+**Example.**
+'''bash 
+ls
+
+Output: file1 file2 file3
+
+ 

@@ -1,0 +1,20 @@
+# Linux & Git Cheat Sheet
+
+## Commands
+1. 'ls'- list contents
+2. 'more'- view contents 
+3. 'mkdir'- make directory
+4. 'mv'- move/rename
+5. 'cd'- change directory
+6. 'pwd'- print working directory
+7. 'rm'- remove
+8. 'cp'- copy
+9. 'touch'- create empty file
+10. 'git init'- initialize new git repo
+11. 'git clone'- clone an existing repo
+12. 'git status'- current status of repo
+13. 'git commit'- save changes
+14. 'git merge'- merge branches
+15. 'git branch'- list branches
+
+---

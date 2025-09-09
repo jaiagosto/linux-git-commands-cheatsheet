@@ -27,4 +27,12 @@ ls
 
 Output: file1 file2 file3
 
+### 2) 'more'- view contents
+**What it does:** Used to view the contents of a file.
+**Example:**
+'''bash
+more
+
+Output: to see the contents of "file1" you would type "more file1" 
+
  

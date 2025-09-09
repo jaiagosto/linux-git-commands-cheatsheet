@@ -43,4 +43,13 @@ mkdir
 
 Output:"mkdir files" creates a new directory named "files" 
 
+### 4) 'mv'-move/rename
+**What it does:** Moves/renames files and directories.
+**Example:**
+'''bash
+mv
+
+Output: "mv file1 file4" renames "file1" to "file4"
+        "mvfile1 files" moves "file1" to the "files" directory
+
 

@@ -52,4 +52,12 @@ mv
 Output: "mv file1 file4" renames "file1" to "file4"
         "mvfile1 files" moves "file1" to the "files" directory
 
+### 5) 'cd'- change directory
+**What it does:** Changes the directory.
+**Example:**
+'''bash
+cd
+
+Output: currently in "file1", "cd file2" will change the current directory to file2
+
 

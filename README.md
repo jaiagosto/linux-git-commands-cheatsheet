@@ -35,4 +35,12 @@ more
 
 Output: to see the contents of "file1" you would type "more file1" 
 
- 
+### 3) 'mkdir'- make directory
+**What it does:** Creates a new directory.
+**Example:** 
+'''bash
+mkdir
+
+Output:"mkdir files" creates a new directory named "files" 
+
+

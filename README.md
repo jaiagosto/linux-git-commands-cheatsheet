@@ -60,4 +60,12 @@ cd
 
 Output: currently in "file1", "cd file2" will change the current directory to file2
 
+### 6) 'pwd'- print working directory
+**What it does:** Displays the current working directory.
+**Example:**
+'''bash
+pwd
+
+Output: /home/files/file1
+
 

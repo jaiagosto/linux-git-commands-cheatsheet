@@ -68,4 +68,12 @@ pwd
 
 Output: /home/files/file1
 
+### 7) 'rm'- remove
+**What it does:** Removes files and directories.
+**Example:**
+'''bash
+rm
+
+Output: "rm file1" deletes file1
+
 

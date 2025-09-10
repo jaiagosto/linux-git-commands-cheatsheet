@@ -117,4 +117,12 @@ git status
 Output: On branch master
         nothing to commit, working tree clean 
 
+### 13) 'git commit'- save changes
+**What it does:** Creates a new commit with the changes in the staging area.
+**Example:**
+'''bash
+git commit 
+
+Output: git commit -m"Add pwd command with example"
+
 

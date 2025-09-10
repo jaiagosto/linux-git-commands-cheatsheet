@@ -92,4 +92,12 @@ touch
 
 Output: "touch file4" creates an empty file named file4
 
+### 10) 'git init'- initialize new git repo
+**What it does:** A one time command used during the initial setup of a new repository.
+**Example**
+'''bash
+git init
+
+Output: .git
+
 

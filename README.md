@@ -125,4 +125,13 @@ git commit
 
 Output: git commit -m"Add pwd command with example"
 
+### 14) 'git merge'- merge branches
+**What it does:** Merges another branch into the current branch.
+**Example:**
+'''bash
+git merge
+
+Output: git switch main
+        git merge cmd-01-ls
+
 

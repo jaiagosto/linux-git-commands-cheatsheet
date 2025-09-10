@@ -134,4 +134,12 @@ git merge
 Output: git switch main
         git merge cmd-01-ls
 
+### 15) 'git branch'- list branches
+**What it does:** Lists all branches in the repository.
+**Example:**
+'''bash
+git branch
+
+Output: cmd-01-ls cmd-02-more cmd-03-mkdir
+
 

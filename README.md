@@ -84,4 +84,12 @@ cp
 
 Output: "cp file2 files" copies file2 to files
 
+### 9) 'touch'- create empty file
+**What it does:** Creates an empty file or updates file timestamps.
+**Example:**
+'''bash
+touch
+
+Output: "touch file4" creates an empty file named file4
+
 

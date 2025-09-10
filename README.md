@@ -100,4 +100,12 @@ git init
 
 Output: .git
 
+### 11) 'git clone'- clone an existing repo
+**What it does:** Copies a remote Git repository to your local machine.
+**Example**
+'''bash
+git clone
+
+Output: "git clone https://github.com/jaiagosto/files.git" will create a copy of the repository in a directory named files
+
 

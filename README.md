@@ -108,4 +108,13 @@ git clone
 
 Output: "git clone https://github.com/jaiagosto/files.git" will create a copy of the repository in a directory named files
 
+### 12) 'git status'- current status of repo
+**What it does:** Shows the current status of your repository.
+**Example:** 
+'''bash
+git status
+
+Output: On branch master
+        nothing to commit, working tree clean 
+
 

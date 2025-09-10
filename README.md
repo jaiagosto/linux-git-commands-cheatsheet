@@ -76,4 +76,12 @@ rm
 
 Output: "rm file1" deletes file1
 
+### 8) 'cp'- copy
+**What it does:** Copies files and directories. 
+**Example:**
+'''bash
+cp
+
+Output: "cp file2 files" copies file2 to files
+
 
